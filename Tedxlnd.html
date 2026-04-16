@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TEDx CUSAT</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Poppins', sans-serif; background: #0b0b0b; color: #fff; }
+
+    header {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.9)), url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d');
+      background-size: cover;
+      background-position: center;
+    }
+
+    header h1 {
+      font-size: 3.5rem;
+      color: #e62b1e;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin: 15px 0;
+      opacity: 0.8;
+    }
+
+    .btn {
+      background: #e62b1e;
+      color: #fff;
+      padding: 12px 25px;
+      text-decoration: none;
+      border-radius: 5px;
+      margin-top: 15px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #ff3b2f;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #e62b1e;
+    }
+
+    .about p {
+      text-align: center;
+      max-width: 700px;
+      margin: auto;
+      line-height: 1.6;
+      opacity: 0.85;
+    }
+
+    .speakers {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #1a1a1a;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 10px;
+    }
+
+    .cta {
+      text-align: center;
+      background: #111;
+      border-radius: 10px;
+      padding: 40px 20px;
+    }
+
+    .cta .btn {
+      display: inline-block;
+      margin-top: 25px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #000;
+      font-size: 0.9rem;
+      opacity: 0.6;
+    }
+
+    @media(max-width: 600px) {
+      header h1 { font-size: 2.2rem; }
+      header p { font-size: 1rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>TEDx CUSAT</h1>
+  <p>Ideas Worth Spreading — Reimagining the Future</p>
+  <a href="#tickets" class="btn">Get Tickets</a>
+</header>
+
+<section class="about">
+  <h2>About TEDx</h2>
+  <p>
+    TEDx events are independently organized TED-style experiences that bring people together to share ideas, inspire innovation, and spark meaningful conversations. TEDx CUSAT aims to showcase voices that challenge perspectives and ignite curiosity.
+  </p>
+</section>
+
+<section>
+  <h2>Speakers</h2>
+  <div class="speakers">
+    <div class="card">
+      <img src="https://via.placeholder.com/300x200?text=Speaker" alt="speaker">
+      <h3>Arjun Menon</h3>
+      <p>Entrepreneur</p>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/300x200?text=Speaker" alt="speaker">
+      <h3>Neha Pillai</h3>
+      <p>AI Researcher</p>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/300x200?text=Speaker" alt="speaker">
+      <h3>Rahul Nair</h3>
+      <p>Filmmaker</p>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/300x200?text=Speaker" alt="speaker">
+      <h3>Ananya Iyer</h3>
+      <p>Social Activist</p>
+    </div>
+  </div>
+</section>
+
+<section id="tickets">
+  <div class="cta">
+    <h2>Join the Experience</h2>
+    <p>Be part of a day filled with ideas, innovation, and inspiration.</p>
+    <a href="#" class="btn">Register Now</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 TEDx CUSAT. Independently organized TED event.</p>
+</footer>
+
+</body>
+</html>
